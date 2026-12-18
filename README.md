@@ -6,8 +6,6 @@ Independent practice in test design, defect reporting, browser automation, and d
 
 **Start here.** Follow a fractional quantity from the Toolshop cart to the API rejection and the value that stayed visible. [CART-BUG-01](https://github.com/Shagato/toolshop-cart-qa/blob/main/docs/defects/CART-BUG-01.md)
 
-The case studies are private on GitHub and require reviewer access.
-
 ## Case studies at a glance
 
 | Project | Skills demonstrated | Key finding |
